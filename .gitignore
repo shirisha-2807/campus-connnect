@@ -121,3 +121,17 @@ app.*.symbols
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 !/dev/ci/**/Gemfile.lock
+# Firebase configuration
+android/app/google-services.json
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Firebase service account credentials
+serviceAccountKey.json
+*service-account*.json
+
+# Android signing files
+*.keystore
